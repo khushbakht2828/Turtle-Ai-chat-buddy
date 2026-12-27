@@ -1,7 +1,9 @@
 # 🐢 Turtly - AI Chat Buddy
 
 Turtly is a C++ chatbot application designed to provide friendly conversations and helpful responses through an interactive graphical user interface.
+## 📸 Project Preview
 
+![Turtly AI Chatbot](Turtly-preview.png)
 ## ✨ Features
 - Interactive chatbot interface
 - Chat history
